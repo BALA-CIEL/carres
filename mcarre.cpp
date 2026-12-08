@@ -13,7 +13,10 @@ int main()
     c1.Setcote(50);
 
     c1.Afficher();
+    
+    cout << "sx = " << c1.Getsx() << endl;
+    cout << "sy = " << c1.Getsy() << endl;
+    cout << "cote = " << c1.GetCote() << endl;
 
     return 0;
-
 }

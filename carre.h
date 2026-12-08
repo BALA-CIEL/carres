@@ -25,4 +25,16 @@ void Setcote(int cote1);
 // Affiche les caractéristiques du carré dans la console
 // Entrées : Aucune / Sortie : Aucune
 void Afficher();
+
+// Retourne la coordonnée sx
+// Entrées : Aucune / Retour : sx (int)
+int Getsx();
+
+// Retourne la coordonnée sy
+// Entrées : Aucune / Retour : sy (int)
+int Getsy();
+
+// Retourne la longueur du côté
+// Entrées : Aucune / Retour : cote (int)
+int GetCote();
 };
