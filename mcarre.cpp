@@ -13,10 +13,16 @@ int main()
     c1.Setcote(50);
 
     c1.Afficher();
-    
+
+    cout << endl;
     cout << "sx = " << c1.Getsx() << endl;
     cout << "sy = " << c1.Getsy() << endl;
     cout << "cote = " << c1.GetCote() << endl;
+
+    cout << endl;
+    c1.Deplacer('s', 15); // Descend de 15 pixels
+    c1.Deplacer('e', 5);  // Va à droite de 5 pixels
+    c1.Afficher();
 
     return 0;
 }
