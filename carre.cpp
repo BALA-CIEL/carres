@@ -2,3 +2,23 @@
 #include "carre.h"
 
 using namespace std;
+
+void CCarre::Setsx(int sx1)
+{
+	sx = sx1;
+}
+
+void CCarre::Setsy(int sy1)
+{
+	sy = sy1;
+}
+
+void CCarre::Setcote(int cote1)
+{
+	cote = cote1;
+}
+
+void CCarre::Afficher()
+{
+	cout << "Carre : sx = " << sx << ", sy = " << sy << ", cote = " << cote << endl;
+}
