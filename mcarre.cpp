@@ -43,5 +43,15 @@ int main()
         tabCarres[i].Afficher();
     }
 
+    cout << endl;
+    CCarre cDefaut;              // Appelle le constructeur par défaut 
+    CCarre cParam(100, 150, 40); // Appelle le constructeur paramétré
+
+    cout << "Carre par defaut : ";
+    cDefaut.Afficher();
+
+    cout << "Carre parametre : ";
+    cParam.Afficher();
+
     return 0;
 }

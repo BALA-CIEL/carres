@@ -10,6 +10,14 @@ private :
 
 public :
 
+// Constructeur par défaut : initialise les attributs à 0
+// Entrées : Aucune / Sortie : Aucune
+CCarre();
+
+// Constructeur paramétré : initialise les attributs avec les valeurs passées
+// Entrées : sx1 (int), sy1 (int), cote1 (int) / Sortie : Aucune
+CCarre(int sx1, int sy1, int cote1);
+
 // Affecte une nouvelle valeur à la coordonnée sx
 // Entrée : sx1 (int) / Sortie : Aucune
 void Setsx(int sx1);
