@@ -53,5 +53,20 @@ int main()
     cout << "Carre parametre : ";
     cParam.Afficher();
 
+    cout << endl;
+
+    // Création d'un carré sur le tas avec le constructeur paramétré
+    CCarre* pCarre = new CCarre(25, 30, 80);
+
+    // Appel des méthodes 
+    pCarre->Afficher();
+    pCarre->Deplacer('n', 10);
+    pCarre->Deplacer(5, 5);
+    pCarre->Afficher();
+
+    // Libération de la mémoire
+    delete pCarre;
+    pCarre = nullptr;
+
     return 0;
 }
