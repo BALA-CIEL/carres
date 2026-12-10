@@ -27,5 +27,21 @@ int main()
     c1.Deplacer(-5, 10); // Décale sx de -5 et sy de +10
     c1.Afficher();
 
+    cout << endl;
+    CCarre tabCarres[4];
+
+    for (int i = 0; i < 4; i++)
+    {
+        tabCarres[i].Setsx(i * 10);
+        tabCarres[i].Setsy(i * 20);
+        tabCarres[i].Setcote(15 + i * 5);
+    }
+
+    for (int i = 0; i < 4; i++)
+    {
+        cout << "Carre [" << i << "] : ";
+        tabCarres[i].Afficher();
+    }
+
     return 0;
 }
