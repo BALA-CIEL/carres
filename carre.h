@@ -47,4 +47,8 @@ int GetCote();
 // Sortie : Aucune
 void Deplacer(char direction, int saut);
 
+// Déplace le carré en ajoutant dx à sx et dy à sy
+// Entrées : dx (int), dy (int) / Sortie : Aucune
+void Deplacer(int dx, int dy);
+
 };

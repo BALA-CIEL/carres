@@ -24,5 +24,8 @@ int main()
     c1.Deplacer('e', 5);  // Va à droite de 5 pixels
     c1.Afficher();
 
+    c1.Deplacer(-5, 10); // Décale sx de -5 et sy de +10
+    c1.Afficher();
+
     return 0;
 }
